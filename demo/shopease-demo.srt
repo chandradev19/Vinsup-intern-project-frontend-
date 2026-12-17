@@ -1,0 +1,23 @@
+1
+00:00:00,300 --> 00:00:19,764
+Welcome to ShopEase, a modern frontend e-commerce storefront built with React, TypeScript, Vite, and Tailwind CSS. On the home page, visitors are greeted by the twenty twenty-six collection hero banner, featured Aura X1 highlight, and curated new arrivals.
+
+2
+00:00:20,560 --> 00:00:33,280
+Scrolling further reveals five device categories: Smartphones, Laptops, Audio, Tablets, and Wearables, alongside the ShopEase editorial showcase and service guarantees.
+
+3
+00:00:35,935 --> 00:00:50,167
+On the Shop page, users can browse all fifteen devices, filter by category and price range, sort results, or search instantaneously across product details using URL-synced query parameters.
+
+4
+00:00:50,966 --> 00:01:06,278
+Opening a product page displays an interactive multi-view image gallery, finish selector, persistent wishlist toggle, and expandable specifications. Clicking Add to Cart stores the selected device in LocalStorage.
+
+5
+00:01:07,075 --> 00:01:21,403
+The slide-over cart drawer updates quantities, calculates subtotals, and tracks free shipping progress in real time. Proceeding to Checkout opens a validated delivery form paired with a live order summary.
+
+6
+00:01:22,200 --> 00:01:36,144
+Submitting the form generates a unique demo order reference and confirmation screen completely on the frontend, requiring no backend server or database. Thank you for watching this ShopEase walkthrough.
